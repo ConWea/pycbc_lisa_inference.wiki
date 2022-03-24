@@ -27,7 +27,7 @@ where
 βn = (n − 1)2π/3 + λ \
 α(t) = 2πt/(1 year) + κ 
 
-and κ = 0, λ = 0 define the initial conditions. The parameter a is equal to
+and κ = 0, λ = 0 define the initial conditions. n defines one of the three craft. The parameter `a` is equal to
 1 AU (Astronomical Unit). The orbital eccentricity is computed based on the
 armlength: e = L/(2a√3).
 
