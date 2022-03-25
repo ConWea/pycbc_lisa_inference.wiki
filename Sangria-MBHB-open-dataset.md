@@ -128,65 +128,113 @@ This section displays and outlines the current progress with each signal found w
 
 ## Relative binning
 
-### 0
+<details>
+  <summary> 0 🟨 </summary>
+  
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot0.png)
 
-![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot0.png)
+</details>
 
-### 1
 
-![relbin1](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot1.png)
+<details>
+  <summary> 1 🟨 </summary>
+  
+  ![relbin1](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot1.png)
 
-### 2
+</details>
 
-![relbin2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot2.png)
+<details>
+  <summary> 2 🟨 </summary>
+  
+  ![relbin2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot2.png)
 
-### 3
+</details>
 
-![relbin3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot3.png)
+<details>
+  <summary> 3 🟨 </summary>
+  
+  ![relbin3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot3.png)
 
-### 4
+</details>
 
-![relbin4](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot4.png)
+<details>
+  <summary> 4 🟨 </summary>
+  
+  ![relbin4](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot4.png)
 
-### 5
+</details>
 
-![relbin5](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot5.png)
+<details>
+  <summary> 5 🟨 </summary>
+  
+  ![relbin5](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot5.png)
 
-### 6
+</details>
 
-![relbin6](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot6.png)
+<details>
+  <summary> 6 🟨 </summary>
+  
+  ![relbin6](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot6.png)
 
-### 7
+</details>
 
-![relbin7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot7.png)
+<details>
+  <summary> 7 🟨 </summary>
+  
+  ![relbin7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot7.png)
 
-### 8
+</details>
 
-![relbin8](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot8.png)
+<details>
+  <summary> 8 🟨 </summary>
+  
+  ![relbin8](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot8.png)
 
-### 9
+</details>
 
-![relbin9](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot9.png)
+<details>
+  <summary> 9 🟨 </summary>
+  
+  ![relbin9](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot9.png)
 
-### 10
+</details>
 
-![relbin10](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot10.png)
+<details>
+  <summary> 10 🟨 </summary>
+  
+  ![relbin10](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot10.png)
 
-### 11
+</details>
 
-![relbin11](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot11.png)
+<details>
+  <summary> 11 🟨 </summary>
+  
+  ![relbin11](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot11.png)
 
-### 12
+</details>
 
-![relbin12](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot12.png)
+<details>
+  <summary> 12 🟨 </summary>
+  
+  ![relbin12](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot12.png)
 
-### 13
+</details>
 
-![relbin13](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot13.png)
+<details>
+  <summary> 13 🟨 </summary>
+  
+  ![relbin13](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot13.png)
 
-### 14
+</details>
 
-![relbin14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot14.png)
+<details>
+  <summary> 14 🟨 </summary>
+  
+  ![relbin14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot14.png)
+
+</details>
+
+
 
 
 
