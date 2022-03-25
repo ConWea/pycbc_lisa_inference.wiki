@@ -66,21 +66,24 @@ This section displays and outlines the current progress with each signal found w
 
 ## Relative binning
 
-###0
-###1
-###2
-###3
-###4
-###5
-###6
-###7
-###8
-###9
-###10
-###11
-###12
-###13
-###14
+### 0
+
+![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/relbin/relbin_plot0.png)
+
+### 1
+### 2
+### 3
+### 4
+### 5
+### 6
+### 7
+### 8
+### 9
+### 10
+### 11
+### 12
+### 13
+### 14
 
 ![relbin14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/relbin/relbin_plot14.png)
 
