@@ -1,8 +1,8 @@
-## Conventions
+# Conventions
 
 Here I briefly outline the understanding between convention of Micheals code and the LDC.
 
-# LDC:
+## LDC:
 * Mass1 - Solar mass
 * Mass2 - Solar mass (Mass1 > Mass2)
 * Spin1 - Mass Squared (Magnitude of spin1)
@@ -31,7 +31,7 @@ and κ = 0, λ = 0 define the initial conditions. n defines one of the three cra
 1 AU (Astronomical Unit). The orbital eccentricity is computed based on the
 armlength: e = L/(2a√3).
 
-# BBHX:
+## BBHX:
 * m1 - Mass1 (Solar mass)
 * m2 - Mass2 (Solar mass, Mass1 > Mass2)
 * a1 - Spin1*cos(PolarAngleOfSpin1) (Dimensionaless spin of m1)
