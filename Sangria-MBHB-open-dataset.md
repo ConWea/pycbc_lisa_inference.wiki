@@ -68,24 +68,63 @@ This section displays and outlines the current progress with each signal found w
 
 ### 0
 
-![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/relbin/relbin_plot0.png)
+![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot0.png)
 
 ### 1
+
+![relbin1](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot1.png)
+
 ### 2
+
+![relbin2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot2.png)
+
 ### 3
+
+![relbin3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot3.png)
+
 ### 4
+
+![relbin4](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot4.png)
+
 ### 5
+
+![relbin5](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot5.png)
+
 ### 6
+
+![relbin6](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot6.png)
+
 ### 7
+
+![relbin7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot7.png)
+
 ### 8
+
+![relbin8](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot8.png)
+
 ### 9
+
+![relbin9](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot9.png)
+
 ### 10
+
+![relbin10](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot10.png)
+
 ### 11
+
+![relbin11](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot11.png)
+
 ### 12
+
+![relbin12](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot12.png)
+
 ### 13
+
+![relbin13](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot13.png)
+
 ### 14
 
-![relbin14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/relbin/relbin_plot14.png)
+![relbin14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot14.png)
 
 
 
