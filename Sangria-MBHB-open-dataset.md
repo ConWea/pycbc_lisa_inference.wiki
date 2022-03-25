@@ -4,9 +4,13 @@ This section displays and outlines the current progress with each signal found w
 
 ## Marginalized phase
 
-### 0
+<details>
+  <summary> <div style="background-color: #FF0000">Highlighted text</div> </summary>
+  
+  ![marge0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot0.png)
 
-![marge0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot0.png)
+</details>
+
 
 ### 1
 
