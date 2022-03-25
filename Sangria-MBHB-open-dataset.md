@@ -6,4 +6,66 @@ This section displays and outlines the current progress with each signal found w
 
 ### 0
 
-![Testing](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot3.png)
+![marge0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot0.png)
+
+### 1
+
+![marge1](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot1.png)
+
+### 2
+
+![marge2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot2.png)
+
+### 3
+
+![marge3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot3.png)
+
+### 4
+
+![marge4](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot4.png)
+
+### 5
+
+![marge5](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot5.png)
+
+### 6
+
+![marge6](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot6.png)
+
+### 7
+
+![marge7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot7.png)
+
+### 8
+
+![marge8](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot8.png)
+
+### 9
+
+![marge9](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot9.png)
+
+### 10
+
+![marge10](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot10.png)
+
+### 11
+
+![marge11](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot11.png)
+
+### 12
+
+![marge12](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot12.png)
+
+### 13
+
+![marge13](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot13.png)
+
+### 14
+
+![marge14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot14.png)
+
+
+
+
+
+
