@@ -41,7 +41,6 @@ armlength: e = L/(2a√3).
 
 * psi (polarization) - arctan2(-sin(EclipticLatitude)sin(InitialPolarAngleL)cos(EclipticLongitude - InitialAzimuthalAngleL) + cos(InitialPolarAngleL)cos(EclipticLatitude), sin(InitialPolarAngleL)sin(EclipticLongitude - InitialAzimuthalAngleL))
 
-* tc - CoalescenceTime (Seconds)
 * lam - EclipticLongitude (Radians SSB coords)
 * beta - EclipticLatitude (Radians SSB coords)
 * t_ref - CoalescenceTime (Seconds)
