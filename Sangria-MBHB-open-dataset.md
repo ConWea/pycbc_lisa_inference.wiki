@@ -4,69 +4,127 @@ This section displays and outlines the current progress with each signal found w
 
 ## Marginalized phase
 
+
 <details>
-  <summary> <div style="background-color: #FF0000">Highlighted text</div> </summary>
+  <summary> 0 🟨 </summary> 
   
   ![marge0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot0.png)
 
 </details>
 
 
-### 1
+<details>
+  <summary> 1 🟥 </summary>
 
-![marge1](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot1.png)
+  ![marge1](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot1.png)
 
-### 2
+</details>
 
-![marge2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot2.png)
+<details>
+  <summary> 2 🟨 </summary>
+  
+  ![marge2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot2.png)
 
-### 3
+</details>
 
-![marge3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot3.png)
 
-### 4
+<details>
+  <summary> 3 🟨 </summary>
+  
+  ![marge3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot3.png)
 
-![marge4](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot4.png)
+</details>
 
-### 5
 
-![marge5](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot5.png)
+<details>
+  <summary> 4 🟨 </summary>
+  
+  ![marge4](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot4.png)
 
-### 6
+</details>
 
-![marge6](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot6.png)
 
-### 7
+<details>
+  <summary> 5 🟥  </summary>
+  
+  ![marge5](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot5.png)
 
-![marge7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot7.png)
+</details>
 
-### 8
 
-![marge8](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot8.png)
+<details>
+  <summary> 6 🟥  </summary>
+  
+  ![marge6](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot6.png)
 
-### 9
+</details>
 
-![marge9](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot9.png)
 
-### 10
+<details>
+  <summary> 7 🟨 </summary>
+  
+  ![marge7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot7.png)
 
-![marge10](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot10.png)
+</details>
 
-### 11
 
-![marge11](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot11.png)
+<details>
+  <summary> 8 🟨 </summary>
+  
+  ![marge8](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot8.png)
 
-### 12
+</details>
 
-![marge12](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot12.png)
 
-### 13
+<details>
+  <summary> 9 🟨 </summary>
+  
+  ![marge9](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot9.png)
 
-![marge13](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot13.png)
+</details>
 
-### 14
 
-![marge14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot14.png)
+<details>
+  <summary> 10 🟨 </summary>
+  
+  ![marge10](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot10.png)
+
+</details>
+
+
+<details>
+  <summary> 11 🟥  </summary>
+  
+  ![marge11](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot11.png)
+
+</details>
+
+
+<details>
+  <summary> 12 🟥  </summary>
+  
+  ![marge12](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot12.png)
+
+</details>
+
+
+<details>
+  <summary> 13 🟥  </summary>
+  
+  ![marge13](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot13.png)
+
+</details>
+
+
+<details>
+  <summary> 14 🟨 </summary>
+  
+  ![marge14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot14.png)
+
+</details>
+
+
+
 
 ## Relative binning
 
