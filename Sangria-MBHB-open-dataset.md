@@ -8,7 +8,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 0 🟨 </summary> 
   
-  
+  ![marge0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot0.png)
 
 </details>
 
