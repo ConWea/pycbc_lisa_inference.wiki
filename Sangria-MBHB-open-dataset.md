@@ -4,7 +4,6 @@ This section displays and outlines the current progress with each signal found w
 
 ## Marginalized phase
 
-
 <details>
   <summary> 0 🟨 </summary> 
   
