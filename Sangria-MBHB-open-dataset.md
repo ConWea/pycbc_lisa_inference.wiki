@@ -7,7 +7,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 0 🟨 </summary> 
   
-  ![marge0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot0.png)
+  ![marge0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/0/margephase_plot0.png)
 
 </details>
 
@@ -17,14 +17,14 @@ This section displays and outlines the current progress with each signal found w
   
   Most recent run did not complete!
 
-  ![marge1](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot1.png)
+  ![marge1](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/1/margephase_plot1.png)
 
 </details>
 
 <details>
   <summary> 2 🟨 </summary>
   
-  ![marge2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot2.png)
+  ![marge2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/2/margephase_plot2.png)
 
 </details>
 
@@ -32,7 +32,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 3 🟨 </summary>
   
-  ![marge3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot3.png)
+  ![marge3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/margephase_plot3.png)
 
 </details>
 
@@ -40,7 +40,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 4 🟨 </summary>
   
-  ![marge4](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot4.png)
+  ![marge4](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/4/margephase_plot4.png)
 
 </details>
 
@@ -50,7 +50,7 @@ This section displays and outlines the current progress with each signal found w
   
   Most recent run did not complete!
 
-  ![marge5](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot5.png)
+  ![marge5](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/5/margephase_plot5.png)
 
 </details>
 
@@ -58,7 +58,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 6 🟥  </summary>
   
-  ![marge6](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot6.png)
+  ![marge6](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/6/margephase_plot6.png)
 
 </details>
 
@@ -66,7 +66,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 7 🟨 </summary>
   
-  ![marge7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot7.png)
+  ![marge7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/7/margephase_plot7.png)
 
 </details>
 
@@ -74,7 +74,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 8 🟨 </summary>
   
-  ![marge8](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot8.png)
+  ![marge8](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/8/margephase_plot8.png)
 
 </details>
 
@@ -84,7 +84,7 @@ This section displays and outlines the current progress with each signal found w
   
   Most recent run did not complete!
 
-  ![marge9](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot9.png)
+  ![marge9](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/9/margephase_plot9.png)
 
 </details>
 
@@ -94,7 +94,7 @@ This section displays and outlines the current progress with each signal found w
   
   Most recent run did not complete!
 
-  ![marge10](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot10.png)
+  ![marge10](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/10/margephase_plot10.png)
 
 </details>
 
@@ -102,7 +102,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 11 🟥  </summary>
   
-  ![marge11](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot11.png)
+  ![marge11](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/11/margephase_plot11.png)
 
 </details>
 
@@ -110,7 +110,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 12 🟥  </summary>
   
-  ![marge12](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot12.png)
+  ![marge12](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/12/margephase_plot12.png)
 
 </details>
 
@@ -120,7 +120,7 @@ This section displays and outlines the current progress with each signal found w
   
   Most recent run did not complete!
 
-  ![marge13](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot13.png)
+  ![marge13](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/13/margephase_plot13.png)
 
 </details>
 
@@ -128,7 +128,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 14 🟨 </summary>
   
-  ![marge14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/margephase_plot14.png)
+  ![marge14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/14/margephase_plot14.png)
 
 </details>
 
