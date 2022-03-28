@@ -9,7 +9,7 @@ This section displays and outlines the current progress with each signal found w
 
   <details>
     <summary> configs </summary>
-       ![data0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/0/data_debug-config.ini)
+       ![data0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/0/data_debug-config.txt)
   </details>
 
   ![marge0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/0/margephase_plot0.png)
