@@ -9,9 +9,11 @@ General comment: Need to enforce m1 > m2 in the plots!
 <details>
   <summary> 0 🟨 </summary> 
   
-  Reading in more data has helped, the infered values are closer to the true value but still off slightly. Run again with even more data?
+  Reading in more data has helped, the inferred values are closer to the true value but still off slightly. Run again with even more data?
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/0/)
+
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/0/params.txt)
 
   ![marge0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/0/margephase_plot0.png)
 
@@ -25,6 +27,8 @@ General comment: Need to enforce m1 > m2 in the plots!
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/1/)
 
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/1/params.txt)
+
   ![marge1](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/1/margephase_plot1.png)
 
 </details>
@@ -35,6 +39,8 @@ General comment: Need to enforce m1 > m2 in the plots!
   Found masses, spins and distance in 90% confidence interval. Next to do - Perform full run (sky params).
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/2/)
+
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/2/params.txt)
 
   ![marge2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/2/margephase_plot2.png)
 
@@ -48,6 +54,8 @@ General comment: Need to enforce m1 > m2 in the plots!
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/)
 
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/params.txt)
+
   ![marge3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/margephase_plot3.png)
 
 </details>
@@ -59,6 +67,8 @@ General comment: Need to enforce m1 > m2 in the plots!
   Found masses and spins in 90% confidence interval. The distance however is slightly off. Next to do - Perform full run (sky params).
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/4/)
+
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/4/params.txt)
 
   ![marge4](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/4/margephase_plot4.png)
 
@@ -72,6 +82,8 @@ General comment: Need to enforce m1 > m2 in the plots!
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/5/)
 
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/5/params.txt)
+
   ![marge5](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/5/margephase_plot5.png)
 
 </details>
@@ -83,6 +95,8 @@ General comment: Need to enforce m1 > m2 in the plots!
   Similar to above, something is broken here. Try restricting the config files to find the signal!
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/6/)
+
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/6/params.txt)
 
   ![marge6](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/6/margephase_plot6.png)
 
@@ -96,6 +110,8 @@ General comment: Need to enforce m1 > m2 in the plots!
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/7/)
 
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/7/params.txt)
+
   ![marge7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/7/margephase_plot7.png)
 
 </details>
@@ -107,6 +123,8 @@ General comment: Need to enforce m1 > m2 in the plots!
   Some reflection in the plot as m1 > m2 not enforced. Enforce this first before running again? SNR seems quite small...
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/8/)
+
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/8/params.txt)
 
   ![marge8](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/8/margephase_plot8.png)
 
@@ -120,6 +138,8 @@ General comment: Need to enforce m1 > m2 in the plots!
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/9/)
 
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/9/params.txt)
+
   ![marge9](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/9/margephase_plot9.png)
 
 </details>
@@ -131,6 +151,8 @@ General comment: Need to enforce m1 > m2 in the plots!
   Most recent run did not complete! Reading in more data has lead to a worse inference plot. Rerun again with similar data as signal 9. 
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/10/)
+
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/10/params.txt)
 
   ![marge10](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/10/margephase_plot10.png)
 
@@ -144,6 +166,8 @@ General comment: Need to enforce m1 > m2 in the plots!
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/11/)
 
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/11/params.txt)
+
   ![marge11](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/11/margephase_plot11.png)
 
 </details>
@@ -155,6 +179,8 @@ General comment: Need to enforce m1 > m2 in the plots!
   Latest run (reading in more data) has found both masses and spins within 90% confidence. Maybe run again with even more data to check for further improvement. 
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/12/)
+
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/12/params.txt)
 
   ![marge12](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/12/margephase_plot12.png)
 
@@ -168,6 +194,8 @@ General comment: Need to enforce m1 > m2 in the plots!
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/13/)
 
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/13/params.txt)
+
   ![marge13](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/13/margephase_plot13.png)
 
 </details>
@@ -179,6 +207,8 @@ General comment: Need to enforce m1 > m2 in the plots!
   Again, reading in more data has lead to a worse result here. Try to reproduce previous inference with less data.
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/14/)
+
+  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/14/params.txt)
 
   ![marge14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/14/margephase_plot14.png)
 
