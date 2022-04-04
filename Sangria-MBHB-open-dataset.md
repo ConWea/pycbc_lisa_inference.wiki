@@ -112,7 +112,7 @@ General comment: Need to enforce m1 > m2 in the plots!
 
   [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/7/params.txt)
 
-  ![marge7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/7/margephase_plot7.png)
+  ![marge7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/7/marge7_new.png)
 
 </details>
 
