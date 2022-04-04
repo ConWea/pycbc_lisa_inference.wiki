@@ -2,10 +2,14 @@
 
 This section displays and outlines the current progress with each signal found within the LDC Sangria MBHB open data set. Currently, we have split this into two sections depending on the model used for the inference, the two being marginalized phase and relative binning. We use either green, yellow or red highlighter on the signal to indicate the progress being made in determining the signal parameters. 
 
+General comment: Need to enforce m1 > m2 in the plots! 
+
 ## Marginalized phase
 
 <details>
   <summary> 0 🟨 </summary> 
+  
+  Reading in more data has helped, the infered values are closer to the true value but still off slightly. Run again with even more data?
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/0/)
 
@@ -17,7 +21,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 1 🟥 </summary>
   
-  Most recent run did not complete!
+  Most recent run did not complete! Not finding the signal at all. Maybe simplify the configs first.
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/1/)
 
@@ -26,8 +30,10 @@ This section displays and outlines the current progress with each signal found w
 </details>
 
 <details>
-  <summary> 2 🟨 </summary>
+  <summary> 2 🟩 </summary>
   
+  Found masses, spins and distance in 90% confidence interval. Next to do - Perform full run (sky params).
+
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/2/)
 
   ![marge2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/2/margephase_plot2.png)
@@ -36,8 +42,10 @@ This section displays and outlines the current progress with each signal found w
 
 
 <details>
-  <summary> 3 🟨 </summary>
+  <summary> 3 🟩  </summary>
   
+  Found masses and spins in 90% confidence interval. The distance however is slightly off. Next to do - Perform full run (sky params).
+
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/)
 
   ![marge3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/margephase_plot3.png)
@@ -46,8 +54,10 @@ This section displays and outlines the current progress with each signal found w
 
 
 <details>
-  <summary> 4 🟨 </summary>
+  <summary> 4 🟩  </summary>
   
+  Found masses and spins in 90% confidence interval. The distance however is slightly off. Next to do - Perform full run (sky params).
+
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/4/)
 
   ![marge4](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/4/margephase_plot4.png)
@@ -58,7 +68,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 5 🟥  </summary>
   
-  Most recent run did not complete!
+  Most recent run did not complete! Something quite off here. Investigate config files to ensure the run completes first!
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/5/)
 
@@ -70,6 +80,8 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 6 🟥  </summary>
   
+  Similar to above, something is broken here. Try restricting the config files to find the signal!
+
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/6/)
 
   ![marge6](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/6/margephase_plot6.png)
@@ -80,6 +92,8 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 7 🟨 </summary>
   
+  Better than last run, by increasing the data given to the run seems to have caught something, but still needs tweaking.
+
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/7/)
 
   ![marge7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/7/margephase_plot7.png)
@@ -88,8 +102,10 @@ This section displays and outlines the current progress with each signal found w
 
 
 <details>
-  <summary> 8 🟨 </summary>
+  <summary> 8 🟩 </summary>
   
+  Some reflection in the plot as m1 > m2 not enforced. Enforce this first before running again? SNR seems quite small...
+
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/8/)
 
   ![marge8](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/8/margephase_plot8.png)
@@ -98,9 +114,9 @@ This section displays and outlines the current progress with each signal found w
 
 
 <details>
-  <summary> 9 🟨 </summary>
+  <summary> 9 🟩  </summary>
   
-  Most recent run did not complete!
+  Expanded data being read in but this run did not complete! Last run worked well, but clear relfections due to m1 > m2 not being enforced. Run again with previous length of data (start -655360, end 655360) and enforce mass constraints.
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/9/)
 
@@ -112,7 +128,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 10 🟨 </summary>
   
-  Most recent run did not complete!
+  Most recent run did not complete! Reading in more data has lead to a worse inference plot. Rerun again with similar data as signal 9. 
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/10/)
 
@@ -122,8 +138,10 @@ This section displays and outlines the current progress with each signal found w
 
 
 <details>
-  <summary> 11 🟥  </summary>
+  <summary> 11 🟨 </summary>
   
+  Previous run was better than most recent. Again, reading in more data has lead to worse results. Previous run with -655360, 655360 gave a green result. Now the signal has been missed altogether! Run again with less data to ensure less data being read in has lead to this. 
+
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/11/)
 
   ![marge11](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/11/margephase_plot11.png)
@@ -132,8 +150,10 @@ This section displays and outlines the current progress with each signal found w
 
 
 <details>
-  <summary> 12 🟥  </summary>
+  <summary> 12 🟩 </summary>
   
+  Latest run (reading in more data) has found both masses and spins within 90% confidence. Maybe run again with even more data to check for further improvement. 
+
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/12/)
 
   ![marge12](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/12/margephase_plot12.png)
@@ -144,7 +164,7 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 13 🟥  </summary>
   
-  Most recent run did not complete!
+  Still not finding this signal. Investigate.
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/13/)
 
@@ -156,6 +176,8 @@ This section displays and outlines the current progress with each signal found w
 <details>
   <summary> 14 🟨 </summary>
   
+  Again, reading in more data has lead to a worse result here. Try to reproduce previous inference with less data.
+
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/14/)
 
   ![marge14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/14/margephase_plot14.png)
