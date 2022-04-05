@@ -42,25 +42,23 @@ General comment: Need to enforce m1 > m2 in the plots!
 
 
 <details>
-  <summary> 3 🟩  </summary>
+  <summary> 3 🟩  running...</summary>
   
   Found masses and spins in 90% confidence interval. The distance however is slightly off. Next to do - Perform full run (sky params).
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/)
 
-  ![marge3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/margephase_plot3.png)
+  ![marge3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/marge3_new.png)
 
 </details>
 
 
 <details>
-  <summary> 4 🟩  </summary>
+  <summary> 4 🟩 running...</summary>
   
   Found masses and spins in 90% confidence interval. The distance however is slightly off. Next to do - Perform full run (sky params).
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/4/)
-
-  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/4/params.txt)
 
   ![marge4](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/4/margephase_plot4.png)
 
@@ -68,13 +66,11 @@ General comment: Need to enforce m1 > m2 in the plots!
 
 
 <details>
-  <summary> 5 🟥  </summary>
+  <summary> 5 🟥  running...</summary>
   
-  Most recent run did not complete! Something quite off here. Investigate config files to ensure the run completes first!
+  Most recent run did not complete! Something quite off here. I have included sky parameters in the search here as this signal is very high SNR. 
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/5/)
-
-  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/5/params.txt)
 
   ![marge5](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/5/margephase_plot5.png)
 
@@ -82,13 +78,11 @@ General comment: Need to enforce m1 > m2 in the plots!
 
 
 <details>
-  <summary> 6 🟥  </summary>
+  <summary> 6 🟥  running...</summary>
   
-  Similar to above, something is broken here. Try restricting the config files to find the signal!
+  It seems like the last run actually asked for data that started before the actual data started! Previous was (-9830400,655360), but tc was 8746488. So changed range to (-4587520,655360). Not changed any other parameters.
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/6/)
-
-  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/6/params.txt)
 
   ![marge6](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/6/margephase_plot6.png)
 
