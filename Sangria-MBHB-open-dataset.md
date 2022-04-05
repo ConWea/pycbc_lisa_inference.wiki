@@ -9,11 +9,9 @@ General comment: Need to enforce m1 > m2 in the plots!
 <details>
   <summary> 0 🟨 </summary> 
   
-  Reading in more data has helped, the inferred values are closer to the true value but still off slightly. Run again with even more data?
+  Reading in more data has helped, the inferred values are closer to the true value but still off slightly. Can run with more data (that keeps within binary range) unless reduce the amount read in after merger? Going to keep the length of data the same for now and allow more parameters to vary.
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/0/)
-
-  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/0/params.txt)
 
   ![marge0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/0/marge0.png)
 
