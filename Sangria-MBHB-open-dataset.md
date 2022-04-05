@@ -30,7 +30,7 @@ General comment: Need to enforce m1 > m2 in the plots!
 </details>
 
 <details>
-  <summary> 2 🟩 </summary>
+  <summary> 2 🟩 running...</summary>
   
   Found masses, spins and distance in 90% confidence interval. Next to do - Perform full run (sky params).
 
@@ -42,7 +42,7 @@ General comment: Need to enforce m1 > m2 in the plots!
 
 
 <details>
-  <summary> 3 🟩  running...</summary>
+  <summary> 3 🟩  </summary>
   
   Found masses and spins in 90% confidence interval. The distance however is slightly off. Next to do - Perform full run (sky params).
 
