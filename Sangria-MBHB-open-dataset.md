@@ -7,7 +7,7 @@ General comment: Need to enforce m1 > m2 in the plots!
 ## Marginalized phase
 
 <details>
-  <summary> 0 🟨 </summary> 
+  <summary> 0 🟨 running...</summary> 
   
   Reading in more data has helped, the inferred values are closer to the true value but still off slightly. Can run with more data (that keeps within binary range) unless reduce the amount read in after merger? Going to keep the length of data the same for now and allow more parameters to vary.
 
@@ -19,13 +19,11 @@ General comment: Need to enforce m1 > m2 in the plots!
 
 
 <details>
-  <summary> 1 🟥 </summary>
+  <summary> 1 🟥 running...</summary>
   
-  Most recent run did not complete! Not finding the signal at all. Maybe simplify the configs first.
+  Most recent run did not complete! Not finding the signal at all. Maybe simplify the configs first. Ran with new configs which reduce the range of distance. 
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/1/)
-
-  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/1/params.txt)
 
   ![marge1](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/1/margephase_plot1.png)
 
@@ -38,21 +36,17 @@ General comment: Need to enforce m1 > m2 in the plots!
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/2/)
 
-  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/2/params.txt)
-
-  ![marge2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/2/margephase_plot2.png)
+  ![marge2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/2/old/margephase_plot2.png)
 
 </details>
 
 
 <details>
-  <summary> 3 🟩  </summary>
+  <summary> 3 🟩  running...</summary>
   
   Found masses and spins in 90% confidence interval. The distance however is slightly off. Next to do - Perform full run (sky params).
 
   [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/)
-
-  [link to "true" values](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/params.txt)
 
   ![marge3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/margephase_plot3.png)
 
