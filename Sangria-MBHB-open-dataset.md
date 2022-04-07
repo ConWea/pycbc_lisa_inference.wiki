@@ -66,7 +66,7 @@ General comment: Need to enforce m1 > m2 in the plots!
 
 
 <details>
-  <summary> 5 🟥  running...</summary>
+  <summary> 5 🟨 running...</summary>
   
   Most recent run did not complete! Something quite off here. I have included sky parameters in the search here as this signal is very high SNR. 
 
