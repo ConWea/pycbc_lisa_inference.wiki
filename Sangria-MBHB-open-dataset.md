@@ -2,6 +2,10 @@
 
 This section displays and outlines the current progress with each signal found within the LDC Sangria MBHB open data set. Currently, we have split this into two sections depending on the model used for the inference, the two being marginalized phase and relative binning. We use either green, yellow or red highlighter on the signal to indicate the progress being made in determining the signal parameters. 
 
+All current config files, TDI frame files and psd's can be found on HAWK at: 
+
+`/nfshome/store03/users/connor.weaving/ian_bbhx/inference/Sangria_v2 `
+
 General comment: Need to enforce m1 > m2 in the plots! 
 
 ## Marginalized phase
