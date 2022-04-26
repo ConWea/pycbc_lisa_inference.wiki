@@ -2,45 +2,44 @@
 
 This section displays and outlines the current progress with each signal found within the LDC Sangria MBHB open data set. Currently, we have split this into two sections depending on the model used for the inference, the two being marginalized phase and relative binning. We use either green, yellow or red highlighter on the signal to indicate the progress being made in determining the signal parameters. 
 
+## For Ian
+
 All current config files, TDI frame files and psd's can be found on HAWK at: 
 
 `/nfshome/store03/users/connor.weaving/ian_bbhx/inference/Sangria_v2 `
 
-General comment: Need to enforce m1 > m2 in the plots! 
+
+### General notes: 
+* Need to enforce m1 > m2 in the plots! 
+* Recently fixed epoch issue. So all new running configs (for marge) will have ecliptic lat/long and inclination added to the search parameters, as well as reading in more data (if possible).
 
 ## Marginalized phase
 
 <details>
-  <summary> 0 🟨 running...</summary> 
+  <summary> 0 🟩 running...</summary> 
   
-  Reading in more data has helped, the inferred values are closer to the true value but still off slightly. Can run with more data (that keeps within binary range) unless reduce the amount read in after merger? Going to keep the length of data the same for now and allow more parameters to vary.
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/0/)
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/0/)
-
-  ![marge0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/0/marge0.png)
+  ![marge0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/0/marge_epochtest0.png)
 
 </details>
 
 
 <details>
-  <summary> 1 🟥 running...</summary>
+  <summary> 1 🟩  running...</summary>
   
-  Most recent run did not complete! Not finding the signal at all. Maybe simplify the configs first. Ran with new configs which reduce the range of distance. 
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/1/)
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/1/)
-
-  ![marge1](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/1/margephase_plot1.png)
+  ![marge1](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/1/marge_epochtest1.png)
 
 </details>
 
 <details>
-  <summary> 2 🟩 running...</summary>
-  
-  Found masses, spins and distance in 90% confidence interval. Next to do - Perform full run (sky params).
+  <summary> 2 🟨 </summary>
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/2/)
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/2/)
 
-  ![marge2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/2/old/margephase_plot2.png)
+  ![marge2](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/2/marge_epochtest2.png)
 
 </details>
 
@@ -48,11 +47,9 @@ General comment: Need to enforce m1 > m2 in the plots!
 <details>
   <summary> 3 🟩  running...</summary>
   
-  Found masses and spins in 90% confidence interval. The distance however is slightly off. Next to do - Perform full run (sky params).
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/3/)
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/)
-
-  ![marge3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/3/marge3_new.png)
+  ![marge3](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/3/marge_epochtest3.png)
 
 </details>
 
@@ -60,95 +57,79 @@ General comment: Need to enforce m1 > m2 in the plots!
 <details>
   <summary> 4 🟩 running...</summary>
   
-  Found masses and spins in 90% confidence interval. The distance however is slightly off. Next to do - Perform full run (sky params).
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/4/)
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/4/)
-
-  ![marge4](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/4/margephase_plot4.png)
+  ![marge4](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/4/marge_epochtest4.png)
 
 </details>
 
 
 <details>
-  <summary> 5 🟨 running...</summary>
-  
-  Most recent run did not complete! Something quite off here. I have included sky parameters in the search here as this signal is very high SNR. 
+  <summary> 5 🟩 running...</summary>
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/5/)
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/5/)
 
-  ![marge5](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/5/margephase_plot5.png)
+  ![marge5](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/5/marge_epochtest5.png)
 
 </details>
 
 
 <details>
-  <summary> 6 🟥  running...</summary>
+  <summary> 6 🟩 running...</summary>
   
-  It seems like the last run actually asked for data that started before the actual data started! Previous was (-9830400,655360), but tc was 8746488. So changed range to (-4587520,655360). Not changed any other parameters.
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/6/)
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/6/)
-
-  ![marge6](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/6/margephase_plot6.png)
+  ![marge6](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/6/marge_epochtest6.png)
 
 </details>
 
 
 <details>
-  <summary> 7 🟨 running...</summary>
-  
-  Better than last run, by increasing the data given to the run seems to have caught something, but still needs tweaking. Going to decrease the range of distance to search over!
+  <summary> 7 🟩 running...</summary>
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/7/)
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/7/)
 
-  ![marge7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/7/marge7_new.png)
+  ![marge7](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/7/marge_epochtest7.png)
 
 </details>
 
 
 <details>
   <summary> 8 🟩 running...</summary>
-  
-  A lot of reflection due to m1 ~ m2. Enfore this in plots for next result! Now running with sky params. Also room to read in more data so changing range from (-9830400,655360) to (-20316160,655360)
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/8/)
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/8/)
 
-  ![marge8](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/8/margephase_plot8.png)
+  ![marge8](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/8/marge_epochtest8.png)
 
 </details>
 
 
 <details>
   <summary> 9 🟩  running...</summary>
-  
-  Rerunning with less data to confirm previous inference
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/9/)
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/9/)
 
-  ![marge9](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/9/margephase_plot9.png)
+  ![marge9](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/9/marge_epochtest9.png)
 
 </details>
 
 
 <details>
-  <summary> 10 🟨 running...</summary>
+  <summary> 10 🟩 running...</summary>
   
-  Reran with less data to try and reproduce original good plot.
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/10/)
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/10/)
-
-  ![marge10](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/10/margephase_plot10.png)
+  ![marge10](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/10/marge_epochtest10.png)
 
 </details>
 
 
 <details>
-  <summary> 11 🟨 running...</summary>
+  <summary> 11 🟩 running...</summary>
   
-  Rerunning with less data to reproduce previous "good" result (-655360,655360)
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/11/)
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/11/)
-
-  ![marge11](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/11/margephase_plot11.png)
+  ![marge11](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/11/marge_epochtest11.png)
 
 </details>
 
@@ -156,35 +137,29 @@ General comment: Need to enforce m1 > m2 in the plots!
 <details>
   <summary> 12 🟩 running...</summary>
   
-  Last run improved by reading more data. Will increase data to (-20316160,655360), wont add any more parameters to search over just yet (unlike signal 8).
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/12/)
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/12/)
-
-  ![marge12](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/12/marge12_new.png)
+  ![marge12](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/12/marge_epochtest12.png)
 
 </details>
 
 
 <details>
-  <summary> 13 🟥  running...</summary>
-  
-  (-9830400,655360) was too large and read in data beyond start! tc is 4800021. Rerun with (-655360,655360).
+  <summary> 13 🟩 running...</summary>
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/13/)
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/13/)
 
-  ![marge13](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/13/margephase_plot13.png)
+  ![marge13](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/13/marge_epochtest13.png)
 
 </details>
 
 
 <details>
-  <summary> 14 🟨 running...</summary>
-  
-  Again, reading in more data has lead to a worse result here. Try to reproduce previous inference with less data (-655360,655360).
+  <summary> 14 🟩 running...</summary>
 
-  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/14/)
+  [link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/14/)
 
-  ![marge14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/coord_test/marge/14/margephase_plot14.png)
+  ![marge14](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/marge/14/marge_epochtest14.png)
 
 </details>
 
