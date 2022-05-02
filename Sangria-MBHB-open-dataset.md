@@ -173,7 +173,7 @@ All current config files, TDI frame files and psd's can be found on HAWK at:
 <details>
   <summary> 0 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/0/rel0.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/0/rel0.png)
 
 </details>
 
@@ -181,98 +181,98 @@ All current config files, TDI frame files and psd's can be found on HAWK at:
 <details>
   <summary> 1 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/1/rel1.png)
+  ![relbin1](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/1/rel1.png)
 
 </details>
 
 <details>
   <summary> 2 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/2/rel2.png)
+  ![relbin2](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/2/rel2.png)
 
 </details>
 
 <details>
   <summary> 3 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/3/rel3.png)
+  ![relbin3](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/3/rel3.png)
 
 </details>
 
 <details>
   <summary> 4 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/4/rel4.png)
+  ![relbin4](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/4/rel4.png)
 
 </details>
 
 <details>
   <summary> 5 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/5/rel5.png)
+  ![relbin5](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/5/rel5.png)
 
 </details>
 
 <details>
   <summary> 6 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/6/rel6.png)
+  ![relbin6](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/6/rel6.png)
 
 </details>
 
 <details>
   <summary> 7 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/7/rel7.png)
+  ![relbin7](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/7/rel7.png)
 
 </details>
 
 <details>
   <summary> 8 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/8/rel8.png)
+  ![relbin8](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/8/rel8.png)
 
 </details>
 
 <details>
   <summary> 9 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/9/rel9.png)
+  ![relbin9](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/9/rel9.png)
 
 </details>
 
 <details>
   <summary> 10 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/10/rel10.png)
+  ![relbin10](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/10/rel10.png)
 
 </details>
 
 <details>
   <summary> 11 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/11/rel11.png)
+  ![relbin11](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/11/rel/rel11.png)
 
 </details>
 
 <details>
   <summary> 12 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/12/rel12.png)
+  ![relbin12](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/12/rel12.png)
 
 </details>
 
 <details>
   <summary> 13 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/13/rel13.png)
+  ![relbin13](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/13/rel13.png)
 
 </details>
 
 <details>
   <summary> 14 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/14/rel14.png)
+  ![relbin14](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/14/rel14.png)
 
 </details>
 
