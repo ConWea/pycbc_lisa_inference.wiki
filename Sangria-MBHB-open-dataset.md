@@ -168,10 +168,12 @@ All current config files, TDI frame files and psd's can be found on HAWK at:
 
 ## Relative binning
 
+[link to configs](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/rel/)
+
 <details>
   <summary> 0 🟨 </summary>
   
-  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot0.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/0/rel0.png)
 
 </details>
 
@@ -179,98 +181,98 @@ All current config files, TDI frame files and psd's can be found on HAWK at:
 <details>
   <summary> 1 🟨 </summary>
   
-  ![relbin1](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot1.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/1/rel1.png)
 
 </details>
 
 <details>
   <summary> 2 🟨 </summary>
   
-  ![relbin2](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot2.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/2/rel2.png)
 
 </details>
 
 <details>
   <summary> 3 🟨 </summary>
   
-  ![relbin3](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot3.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/3/rel3.png)
 
 </details>
 
 <details>
   <summary> 4 🟨 </summary>
   
-  ![relbin4](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot4.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/4/rel4.png)
 
 </details>
 
 <details>
   <summary> 5 🟨 </summary>
   
-  ![relbin5](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot5.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/5/rel5.png)
 
 </details>
 
 <details>
   <summary> 6 🟨 </summary>
   
-  ![relbin6](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot6.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/6/rel6.png)
 
 </details>
 
 <details>
   <summary> 7 🟨 </summary>
   
-  ![relbin7](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot7.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/7/rel7.png)
 
 </details>
 
 <details>
   <summary> 8 🟨 </summary>
   
-  ![relbin8](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot8.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/8/rel8.png)
 
 </details>
 
 <details>
   <summary> 9 🟨 </summary>
   
-  ![relbin9](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot9.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/9/rel9.png)
 
 </details>
 
 <details>
   <summary> 10 🟨 </summary>
   
-  ![relbin10](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot10.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/10/rel10.png)
 
 </details>
 
 <details>
   <summary> 11 🟨 </summary>
   
-  ![relbin11](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot11.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/11/rel11.png)
 
 </details>
 
 <details>
   <summary> 12 🟨 </summary>
   
-  ![relbin12](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot12.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/12/rel12.png)
 
 </details>
 
 <details>
   <summary> 13 🟨 </summary>
   
-  ![relbin13](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot13.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/13/rel13.png)
 
 </details>
 
 <details>
   <summary> 14 🟨 </summary>
   
-  ![relbin14](https://ligo.gravity.cf.ac.uk/~connor.weaving/lisa_inference/relbin/relbin_plot14.png)
+  ![relbin0](https://ligo.gravity.cf.ac.uk/~connor.weaving/Sangria_v2/14/rel14.png)
 
 </details>
 
